@@ -659,11 +659,9 @@
   .founder { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
   .founder-photo {
     width: 150px; height: 150px; border-radius: 50%;
-    background: repeating-linear-gradient(135deg, #EDE7D8 0 10px, #E4DDCB 10px 20px);
-    display: flex; align-items: center; justify-content: center;
-    font-family: var(--mono); font-size: 24px; color: var(--text-2); letter-spacing: 0.1em; text-transform: uppercase;
+    object-fit: cover; object-position: top center;
+    display: block;
   }
-  /* [TBD: founder headshots] */
   .founder-name { font-size: 36px; font-weight: 600; color: var(--ink); letter-spacing: -0.01em; line-height: 1.05; }
   .founder-role { font-family: var(--mono); font-size: 24px; color: var(--turmeric); letter-spacing: 0.12em; text-transform: uppercase; margin-top: 4px; font-weight: 500; }
   .team-bottom { display: grid; grid-template-columns: 1fr 1.2fr; gap: 80px; align-items: start; padding-top: 32px; border-top: 2px solid var(--ink); }
@@ -1310,24 +1308,21 @@
   <h2 class="team-head">Right place. Right time. <em>Right people.</em></h2>
   <div class="founders">
     <div class="founder">
-      <div class="founder-photo">Photo</div>
-      <!-- [TBD: Devansh headshot] -->
+      <img class="founder-photo" src="assets/devansh.jpeg" alt="Devansh Gupta">
       <div>
         <div class="founder-name">Devansh Gupta</div>
         <div class="founder-role">Tech · IIT KGP</div>
       </div>
     </div>
     <div class="founder">
-      <div class="founder-photo">Photo</div>
-      <!-- [TBD: Animesh headshot] -->
+      <img class="founder-photo" src="assets/animesh.jpeg" alt="Animesh Raj">
       <div>
         <div class="founder-name">Animesh Raj</div>
         <div class="founder-role">Tech · IIT KGP</div>
       </div>
     </div>
     <div class="founder">
-      <div class="founder-photo">Photo</div>
-      <!-- [TBD: Nishant headshot] -->
+      <img class="founder-photo" src="assets/nishant.jpeg" alt="Nishant Kumar">
       <div>
         <div class="founder-name">Nishant Kumar</div>
         <div class="founder-role">Finance &amp; Ops · IIT KGP</div>
